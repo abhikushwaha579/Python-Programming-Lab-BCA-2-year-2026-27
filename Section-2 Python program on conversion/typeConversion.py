@@ -1,0 +1,6 @@
+num = input("Enter  a number : ")
+print(type(num))
+convertNum= int(num)
+convertNum2 = float(num)
+print(type(convertNum))
+print(type(convertNum2))

@@ -1,0 +1,7 @@
+decimalNum=int(input("Enter a decimal integer : "))
+binaryStr=bin(decimalNum)
+octalStr=oct(decimalNum)
+hexStr=hex(decimalNum)
+print(f"Binary (with prefix) : {binaryStr}")
+print(f"Octal (with prefix) : {octalStr}")
+print(f"Hexadecimal (with prefix) : {hexStr}")
