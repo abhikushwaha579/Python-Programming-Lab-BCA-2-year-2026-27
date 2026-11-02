@@ -6,7 +6,7 @@ if len(num2) == 0 :
 else :
     print("List is not Empty ")
 #m-2
-if num == [] :
+if num2 == [] :
    print("List is Empty")
 else :
    print("List is not Empty ")             

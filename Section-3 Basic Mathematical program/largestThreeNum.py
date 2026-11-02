@@ -9,4 +9,4 @@ elif num2 > num1 and num2 > num3 :
 elif num3 > num1 and num3 > num2 :
     print(f"{num3} is largest number among three number ")
 else :
-    print("You entered zero or Equal ")             
+    print("You entered zero or Equal ")              

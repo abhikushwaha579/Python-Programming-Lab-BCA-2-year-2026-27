@@ -10,5 +10,5 @@ print(combined_marks)
 # print(marks)
 
 #m-3 
-combined_marks2 = [*marks ,23,45, *marks2]
+combined_marks2 = [*marks , *marks2]
 print(combined_marks2)
