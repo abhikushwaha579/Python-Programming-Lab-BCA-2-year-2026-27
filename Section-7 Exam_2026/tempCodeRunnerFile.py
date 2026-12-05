@@ -1,0 +1,1 @@
+    print("The String is not a palidrome")    

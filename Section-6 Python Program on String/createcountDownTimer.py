@@ -18,4 +18,4 @@ def countdown_timer(seconds):
     print("Time's up! ⏰")
 
 
-countdown_timer(10)
+countdown_timer(7)
